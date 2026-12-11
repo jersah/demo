@@ -1,6 +1,6 @@
 FROM maven:3.9-eclipse-temurin-21-alpine AS build
 WORKDIR /workspace
-COPY . .
+COPY ../.. .
 RUN ./mvnw -B -DskipTests package
 
 FROM eclipse-temurin:21-jre-alpine
