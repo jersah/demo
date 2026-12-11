@@ -12,6 +12,7 @@ public class TestController {
 
     @GetMapping("/oppen")
     public String oppen() {
+        System.out.println("träffa öppen");
         return "Öppen endpoint fungerar!";
     }
 
